@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of  7:00pm -5:30pm 7/11 check point backup",
+  "description": "An MVP for a multi-platform product search and unified wishlist app. Search products from various retailers and save them to a single, persistent wishlist.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
